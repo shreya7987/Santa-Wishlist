@@ -4,6 +4,7 @@
 
 // CREATE MAGICAL SNOWFALL
 
+
 function createSnowflakes() {
     const snowContainer = document.createElement("div");
 
